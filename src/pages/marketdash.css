@@ -1,0 +1,79 @@
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: radial-gradient(circle at center, #0b1f3a, #020617);
+  height: 100vh;
+  color: white;
+}
+
+.profile-pic {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  border: 2px solid #22c55e;
+}
+
+/* slogan */
+.slogan {
+  text-align: center;
+  margin-top: 10px;
+  color: #9ca3af;
+  font-size: 18px;
+}
+
+/* market intro */
+.market-intro {
+  text-align: center;
+  margin-top: 15px;
+  margin-bottom: 40px;
+  font-size: 16px;
+  color: #cbd5f5;
+  letter-spacing: 1px;
+}
+
+/* market container */
+.market-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.market-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 260px);
+  gap: 30px;
+}
+
+/* market cards */
+.market-card {
+  background: #081a33;
+  border-radius: 12px;
+  padding: 40px;
+  text-align: center;
+  cursor: pointer;
+  transition: 0.3s;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+}
+
+.market-card:hover {
+  transform: translateY(-8px) scale(1.05);
+  background: #0f2a52;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.7);
+}
+
+.market-title {
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+.market-desc {
+  color: #9ca3af;
+  font-size: 14px;
+}
+
+@media (max-width: 600px) {
+  .market-grid {
+    grid-template-columns: 1fr;
+  }
+}

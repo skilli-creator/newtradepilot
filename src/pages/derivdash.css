@@ -1,0 +1,51 @@
+.dashboard-container {
+  max-width: 800px;
+  margin: auto;
+  padding: 30px;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #fff;
+  background: #0a1a2f;
+  border-radius: 12px;
+}
+
+.dashboard-title {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 6px;
+}
+
+.form-group select,
+.form-group input {
+  width: 100%;
+  padding: 10px;
+  border-radius: 6px;
+  border: none;
+  outline: none;
+}
+
+.form-actions {
+  text-align: center;
+}
+
+.form-actions button {
+  padding: 12px 24px;
+  background: #0ea5e9;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.form-actions button:hover {
+  background: #0284c7;
+}

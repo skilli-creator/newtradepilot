@@ -1,0 +1,114 @@
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+
+  /* Deep trading background */
+  background: radial-gradient(circle at top, #0b1220, #020617 80%);
+  color: #e5e7eb;
+}
+
+/* Main container */
+.container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 40px;
+  text-align: center;
+}
+
+/* Top badge */
+.badge {
+  display: inline-block;
+  padding: 8px 18px;
+  border-radius: 999px;
+  background: rgba(14, 165, 233, 0.1);
+  color: #38bdf8;
+  font-size: 13px;
+  border: 1px solid rgba(56, 189, 248, 0.3);
+  backdrop-filter: blur(10px);
+}
+
+/* Main heading */
+h1 {
+  font-size: 60px;
+  margin: 20px 0;
+  font-weight: 700;
+}
+
+/* Highlight text (trading blue glow) */
+.highlight {
+  color: #22c55e; /* forex green */
+  text-shadow: 0 0 15px rgba(34, 197, 94, 0.5);
+}
+
+/* Subtitle */
+.subtitle {
+  color: #94a3b8;
+  max-width: 700px;
+  margin: auto;
+  margin-bottom: 30px;
+  line-height: 1.6;
+}
+
+/* Button */
+.button {
+  display: inline-block;
+  padding: 16px 34px;
+  background: linear-gradient(135deg, #22c55e, #16a34a);
+  color: white;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: bold;
+  box-shadow: 0 0 20px rgba(34, 197, 94, 0.4);
+  transition: 0.3s ease;
+}
+
+.button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 0 30px rgba(34, 197, 94, 0.7);
+}
+
+/* Cards container */
+.cards {
+  display: flex;
+  gap: 30px;
+  margin-top: 60px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+/* Individual card */
+.card {
+  background: rgba(15, 23, 42, 0.7);
+  padding: 30px;
+  width: 300px;
+  border-radius: 16px;
+  text-align: left;
+
+  /* Glass effect */
+  backdrop-filter: blur(12px);
+
+  /* Subtle border */
+  border: 1px solid rgba(148, 163, 184, 0.1);
+
+  /* Glow */
+  box-shadow: 0 0 25px rgba(0, 0, 0, 0.5);
+
+  transition: 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0 40px rgba(34, 197, 94, 0.2);
+}
+
+/* Card title */
+.card h3 {
+  margin-top: 0;
+  color: #f1f5f9;
+}
+
+/* Card text */
+.card p {
+  color: #94a3b8;
+  line-height: 1.5;
+}
